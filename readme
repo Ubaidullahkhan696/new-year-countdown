@@ -1,0 +1,67 @@
+New Year Countdown Timer
+
+The New Year Countdown Timer is a simple and interactive web application built using HTML, CSS, and JavaScript. It dynamically calculates and displays the remaining days, hours, minutes, and seconds until the upcoming New Year.
+
+
+#---------------------------------------------------------------------
+
+✨ Features
+
+Live countdown updated every second
+
+Automatically detects the upcoming year
+
+Clean and minimal user interface
+
+Lightweight and beginner-friendly JavaScript logic
+
+#---------------------------------------------------------------------
+
+🛠️ Technologies Used
+
+HTML5 – Structure
+
+CSS3 – Styling and layout
+
+JavaScript (Vanilla) – Time calculations and DOM manipulation
+
+#---------------------------------------------------------------------
+
+🚀 How It Works
+
+JavaScript gets the current date and year
+
+The app sets January 1st of the next year as the target date
+
+Time difference is calculated every second
+
+Remaining days, hours, minutes, and seconds are updated in real time
+
+#---------------------------------------------------------------------
+
+📂 Project Structure
+├── index.html
+├── index.css
+├── index.js
+
+
+#---------------------------------------------------------------------
+
+▶️ Usage
+
+Clone or download the repository
+
+Open index.html in any modern web browser
+
+Watch the countdown update live
+
+
+#---------------------------------------------------------------------
+
+📌 Use Cases
+
+Practicing JavaScript Date and setInterval
+
+Countdown timers for events
+
+Beginner web development projects
